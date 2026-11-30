@@ -2,6 +2,8 @@
 
 # OFFGRID
 
+Inspired by Gireesh Kumar Reddy.
+
 ### Room to Be Yourself
 
 A digital wardrobe experience adapted by Zyberlane.
@@ -73,7 +75,6 @@ through this showcase.
 
 ## Credits & Attribution
 
-- Original implementation: the VÉLUNE interactive wardrobe by Gireesh Kumar Reddy, adapted with permission.
 - Brand adaptation and management: Zyberlane.
 - Fonts: Archivo via Google Fonts; Cormorant Garamond and Manrope under the SIL Open Font License.
 - Garment and editorial imagery remain subject to their original rights; no independent clearance is claimed.
